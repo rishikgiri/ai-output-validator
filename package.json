@@ -1,0 +1,51 @@
+{
+  "name": "@rkgiri/ai-output-validator",
+  "version": "0.1.0",
+  "description": "Makes sure that an AI's JSON has the form your app expects.",
+  "keywords": [
+    "ai",
+    "llm",
+    "json",
+    "schema",
+    "validation",
+    "structured-output",
+    "zod"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/ai-output-validator/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "ajv": "^8.21.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/ai-output-validator.git"
+  },
+  "bugs": "https://github.com/rishikgiri/ai-output-validator/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "zod": "^4.6.7"
+  }
+}
